@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 折りたたみの携帯電話の形 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp" android:viewportWidth="48" android:viewportHeight="48">
+    <path android:fillColor="#E8743B" android:pathData="M8,4h32a4,4 0,0 1,4 4v32a4,4 0,0 1,-4 4h-32a4,4 0,0 1,-4 -4v-32a4,4 0,0 1,4 -4z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M16,8h16a3,3 0,0 1,3 3v11h-22v-11a3,3 0,0 1,3 -3z" />
+    <path android:fillColor="#E8743B" android:pathData="M17,11h14v8h-14z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M13,24h22v13a3,3 0,0 1,-3 3h-16a3,3 0,0 1,-3 -3z" />
+    <path android:fillColor="#E8743B" android:pathData="M16,27h4v2.5h-4zM22,27h4v2.5h-4zM28,27h4v2.5h-4zM16,31h4v2.5h-4zM22,31h4v2.5h-4zM28,31h4v2.5h-4zM16,35h4v2.5h-4zM22,35h4v2.5h-4zM28,35h4v2.5h-4z" />
+</vector>

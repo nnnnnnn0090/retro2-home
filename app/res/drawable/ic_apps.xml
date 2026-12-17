@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 「アプリ一覧」の枠のアイコン（丸の中に 3×3 の点） -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp" android:viewportWidth="48" android:viewportHeight="48">
+    <path android:fillColor="#5B6B8C" android:pathData="M24,0a24,24 0,1 1,0 48a24,24 0,1 1,0 -48z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M15,15m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0M24,15m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0M33,15m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0M15,24m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0M24,24m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0M33,24m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0M15,33m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0M24,33m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0M33,33m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+</vector>
